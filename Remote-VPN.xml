@@ -1,0 +1,42 @@
+<connections>
+  <connection>
+    <name>Remote-VPN</name>
+    <machine>0</machine>
+    <type>manual</type>
+    <transport_mode>2</transport_mode>
+    <ui>
+      <show_remember_password>1</show_remember_password>
+      <show_alwaysup>0</show_alwaysup>
+      <show_autoconnect>0</show_autoconnect>
+      <show_passcode>0</show_passcode>
+      <save_username>1</save_username>
+    </ui>
+    <ike_settings>
+      <mode_config>1</mode_config>
+      <server>192.168.0.25</server>
+      <authentication_method>Preshared Key</authentication_method>
+      <fgt>1</fgt>
+      <version>2</version>
+      <mode>aggressive</mode>
+      <nat_traversal>1</nat_traversal>
+      <nat_alive_freq>10</nat_alive_freq>
+      <dhgroup>20;21</dhgroup>
+      <proposals>
+        <proposal>aes128|sha256</proposal>
+        <proposal>aes256|sha256</proposal>
+        <proposal>aes128gcm|prfsha256</proposal>
+        <proposal>aes256gcm|prfsha384</proposal>
+      </proposals>
+      <auth_data>
+        <preshared_key>Liverpool8686</preshared_key>
+      </auth_data>
+    </ike_settings>
+    <ipsec_settings>
+      <use_vip>1</use_vip>
+      <virtualip>
+        <type>modeconfig</type>
+        <dnsserver/>
+      </virtualip>
+    </ipsec_settings>
+  </connection>
+</connections>
